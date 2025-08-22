@@ -6,7 +6,7 @@
 
 ```
 sudo apt-get install libsfml-dev # install the SFML lib.
-
+hhhh
 git clone https://github.com/jsyqrt/games.git
 cd games
 
